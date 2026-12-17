@@ -1,0 +1,20 @@
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.log
+
+# Research data
+data/raw/
+data/processed/
+
+# Analysis results
+results/
+
+# Environment files
+.env
